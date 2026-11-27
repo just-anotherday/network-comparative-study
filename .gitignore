@@ -1,0 +1,47 @@
+# Private experiment inputs and outputs
+/results/
+/raw/
+/data/raw/
+captures/
+screenshots/
+private/
+*.pcap
+*.pcapng
+*.cap
+*[Ss]creenshot*.png
+*[Ss]creenshot*.jpg
+*[Ss]creenshot*.jpeg
+*_ethernet_plaintext_http.png
+*_ethernet_encrypted_transport.png
+*.log
+*.err
+timings.csv
+url.txt
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+config.json
+config.local.*
+*.conf
+*.ovpn
+*.key
+*.pem
+*.p12
+*.pfx
+*.ppk
+id_rsa
+id_ed25519
+id_ecdsa
+id_dsa
+tailscaled.state
+
+# Python and operating-system metadata
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+Desktop.ini
